@@ -7,5 +7,5 @@
 def judge(score: int) -> str:
     """点数を受け取り、「合格」か「不合格」を返します"""
     if score >= 合格の基準:
-        return "合格"
+        return "合格1"
     return "不合格"
